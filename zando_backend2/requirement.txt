@@ -1,0 +1,16 @@
+
+fastapi
+uvicorn[standard]
+
+SQLAlchemy
+pymysql
+passlib[bcrypt]
+python-jose
+
+pydantic
+
+
+numpy
+scikit-learn
+
+python-dotenv

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Choisir vos centres d'intérêt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Choisissez vos centres d'intérêt</h1>
+    <p>Cliquez sur les catégories que vous aimez :</p>
+
+    <div id="interests-list">
+        <label><input type="checkbox" value="sport"> Sport</label><br>
+        <label><input type="checkbox" value="vetements"> Vêtements</label><br>
+        <label><input type="checkbox" value="musique"> Musique</label><br>
+        <label><input type="checkbox" value="technologie"> Technologie</label><br>
+        <label><input type="checkbox" value="jeux"> Jeux</label><br>
+    </div>
+
+    <button onclick="saveInterests()">Valider</button>
+    <button onclick="skipOnboarding()">Ignorer</button>
+</div>
+<script src="app.js"></script>
+<script>checkOnboarding();</script>
+</body>
+</html>

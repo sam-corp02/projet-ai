@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Zando Marketplace</h1>
+            <div class="dashboard">
+                <span id="dashboard-user"></span>
+                <span id="dashboard-reco"></span>
+            </div>
+            <input type="text" placeholder="Rechercher..." class="search-bar">
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>Produits</h2>
+            <div id="products"></div>
+        </section>
+
+        <section>
+            <h2>Recommandé pour vous</h2>
+            <div id="recommendations"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+    <script>initMarketplace();</script>
+</body>
+</html>

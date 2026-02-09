@@ -1,0 +1,9 @@
+body { font-family: Arial; background:#f5f5f5; margin:0; padding:0; }
+header { background:orange; color:white; padding:10px 20px; display:flex; align-items:center; justify-content:space-between; }
+.header-container h1 { margin:0; }
+.dashboard span { margin-left:15px; font-weight:bold; }
+.search-bar { padding:5px; border-radius:4px; border:none; width:200px; }
+.container { width:90%; max-width:1200px; margin:20px auto; padding:20px; background:white; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+h2 { text-align:left; margin-top:20px;}
+#products div, #recommendations div { padding:10px; margin:5px 0; border-bottom:1px solid #ddd; cursor:pointer;}
+#products div:hover, #recommendations div:hover { background:#f0f0f0;}
